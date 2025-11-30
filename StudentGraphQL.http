@@ -1,0 +1,6 @@
+@StudentGraphQL_HostAddress = http://localhost:5289
+
+GET {{StudentGraphQL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
